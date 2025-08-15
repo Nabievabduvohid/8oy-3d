@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentф</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="flex bg-violet-950 justify-center p-[160px]">
+    <div class="bg-[#1b0f3b] p-8 rounded-2xl shadow-lg w-[400px] border border-purple-400/40">
+        <h1 class="text-center text-3xl font-bold text-white mb-6 tracking-wide">Text-to-Voice</h1>
+        
+        <textarea id="text" placeholder="Напишите Текст..."  
+            class="w-full h-32 p-3 rounded-lg bg-[#d6d4ec] text-gray-800 placeholder-gray-500 outline-none resize-none focus:ring-2 focus:ring-purple-400 focus:outline-none shadow-inner"></textarea>
+
+        <!-- Ovozlar ro‘yxati -->
+        <select id="voiceSelect" class="mt-4 w-full p-2 rounded-lg bg-white text-gray-800 shadow-inner"></select>
+
+        <button onclick="speakText()"  
+            class="mt-4 w-full py-3 bg-blue-600 hover:bg-blue-700 active:scale-95 transition-all duration-200 text-white font-semibold rounded-lg shadow-md">
+            ГОЛОС
+        </button>
+    </div>
+   <script src="./main.js"></script>
+</body>
+</html>
